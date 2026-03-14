@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header bg-success text-white text-center">
+                <h3>Result Card</h3>
+            </div>
+            <div class="card-body text-center">
+                <h4>{{ student.name }}</h4>
+                <p class="text-muted">Roll No: {{ student.roll_no }}</p>
+                <hr>
+                <table class="table table-bordered">
+                    <tr><td>Math</td><td>{{ student.math }}</td></tr>
+                    <tr><td>Science</td><td>{{ student.science }}</td></tr>
+                    <tr><td>English</td><td>{{ student.english }}</td></tr>
+                    <tr class="table-active"><td>Total</td><td>{{ student.total }}</td></tr>
+                    <tr class="table-active"><td>Percentage</td><td>{{ student.percentage }}%</td></tr>
+                    <tr class="table-active"><td>Grade</td><td><strong>{{ student.grade }}</strong></td></tr>
+                </table>
+                <a href="{{ url_for('index') }}" class="btn btn-secondary">Back to List</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
